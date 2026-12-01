@@ -1,5 +1,68 @@
 export const ARTICLES = [
     {
+    id: 134,
+    title: "Migration Advisory Committee Update: The MAC Recommends Abolishing Innovator Founder Visa Over Poor Business Performance",
+    author: "Leena Chouhan",
+    date: "2026-12-01",
+    excerpt: "The Migration Advisory Committee has published an 80-page review of the Global Talent and Innovator Founder visa routes. Leena Chouhan, Head of Immigration at Taylor Hampton Solicitors, explains what the MAC recommends and what it could mean for applicants, creative professionals and employers.",
+    category: "Immigration Law",
+    slug: "mac-recommends-abolishing-innovator-founder-visa-global-talent-review",
+    content: `<p>The future of two important UK immigration routes is under scrutiny following a major review by the Migration Advisory Committee (MAC). Published on 18 November 2026, the 80-page report examines the effectiveness of the Global Talent and Innovator Founder visa routes in attracting highly skilled individuals and entrepreneurs to the UK.</p>
+<p>In this update, Leena Chouhan presents the findings which we believe to be important for all applicants. The MAC suggests that the Government should abolish the Innovator Founder visa in its current form or alternatively substantially reform it. By contrast, it considers the Global Talent route broadly successful, although it has proposed changes to its endorsement and settlement requirements.</p>
+<p>For international entrepreneurs and all applicants these recommendations could have important implications for future UK immigration planning. Moreover, it will impact anyone hiring applicants.</p>
+<h2><strong>Innovator Founder visa: Why does the MAC want reform?</strong></h2>
+<p>The Innovator Founder visa was introduced to attract entrepreneurs with innovative business ideas capable of contributing to the UK economy. However, the MAC&rsquo;s review raises serious questions about whether the route is achieving its objectives.</p>
+<p>The Committee found that a significant proportion of businesses established by visa holders were performing poorly, even after several years of trading. It also highlighted low incomes among visa holders and warned that the route could create a net fiscal cost over the longer term.</p>
+<p>Whilst some businesses achieve impressive results, the MAC concludes that their success did not compensate for the relatively poor performance of the majority.</p>
+<p>The Committee acknowledged that predicting entrepreneurial success is difficult. Nevertheless, it believes the current system needs fundamental change.</p>
+<p>Its recommendation is clear: the Government should either abolish the route or introduce substantial reforms to make it considerably more selective.</p>
+<h2><strong>What changes could be introduced?</strong></h2>
+<p>If the Government decides to retain the Innovator Founder visa, the MAC recommends several significant changes:</p>
+<ul>
+<li><strong>Longer settlement period:</strong> Increase the standard qualifying period for settlement from three to five years. This would allow more time to assess business performance.</li>
+<li><strong>Stronger performance criteria:</strong> Introduce more robust measures to establish whether businesses are genuinely successful.</li>
+<li><strong>Improved endorsement safeguards:</strong> Address potential conflicts of interest involving Endorsing Bodies. In particular, they should only provide paid support services to applicants endorsed by other bodies.</li>
+<li><strong>Retain interviews:</strong> Continue using interviews as part of the assessment process. This personal engagement is vital for assessing candidates and should be integral to the process.</li>
+<li><strong>Maintain innovation standards:</strong> Do not remove the innovation requirement unless an equally stringent alternative is introduced.</li>
+</ul>
+<p>These proposals suggest a much more demanding approach to entrepreneur migration. Applicants may need to demonstrate not only an innovative business concept but also credible evidence of commercial progress and longer-term viability.</p>
+<h2><strong>The Global Talent visa: The MAC announces a more positive assessment</strong></h2>
+<p>The MAC reached a considerably more favourable conclusion about the Global Talent visa.</p>
+<p>The route is designed to attract internationally recognised leaders and emerging leaders in fields including science, research, technology, academia, arts and culture. In fact, unlike the Skilled Worker route, it does not require a job offer or a minimum salary. This flexibility is particularly valuable for individuals working independently, pursuing research or developing careers in the creative industries.</p>
+<p>The MAC found that employment rates were high and earnings were generally respectable. It also estimated that individuals who arrived through the route in 2022/23 would generate a positive net fiscal contribution of approximately &pound;420,000 each over their lifetimes. The estimated overall contribution was &pound;2.2 billion. However, the Committee identified concerns about applicants with very low earnings.</p>
+<p>Its analysis suggested that between 8% and 21% of main applicants granted Global Talent visas in 2022/23 had earnings below &pound;12,571 in their second year. The range reflects uncertainty around individuals with no recorded earnings. We must remember the sector here. Essentially, the MAC noted that low earnings were partly associated with individuals working in the creative industries. This is an important consideration for artists, performers and other creative professionals who may have irregular incomes or work across several projects.</p>
+<h2><strong>Proposed changes to Global Talent settlement</strong></h2>
+<p>Although the MAC supports the route, it recommends introducing a modest income requirement for applicants seeking settlement. Thus, the proposed threshold must account for, at least, the full-time National Living Wage and should be sufficient to support a basic standard of living.</p>
+<p>The Committee also recommends requiring applicants to demonstrate sustained engagement in their field of talent when applying for settlement.</p>
+<p>Other proposals include:</p>
+<ul>
+<li>Requiring reference letters to be sent directly and confidentially to Endorsing Bodies.</li>
+<li>Introducing clearer guidance to prevent referees from supporting applicants where conflicts of interest exist.</li>
+<li>Improving the information available about endorsement criteria and supporting evidence.</li>
+<li>Reviewing Home Office and Endorsing Body guidance annually.</li>
+</ul>
+<p>These proposals could affect how applicants prepare their initial applications and demonstrate their continuing contribution to their professional field.</p>
+<h2><strong>What about dependants and family settlement?</strong></h2>
+<p>The MAC also examined the settlement arrangements for family members of Global Talent and Innovator Founder visa holders.</p>
+<p>Historically, dependants have faced a five-year settlement pathway compared with three years for many main applicants.</p>
+<p>The Committee recognised that this difference could create uncertainty for families and potentially discourage highly skilled individuals from moving to or remaining in the UK.</p>
+<p>The Government&rsquo;s November 2026 response to its Earned Settlement consultation has addressed part of this concern by bringing dependants&rsquo; settlement pathways into line with those of main applicants and allowing couples to meet mandatory earnings requirements at household level.</p>
+<p>The MAC welcomed this approach. It considered that household circumstances should be taken into account rather than assessing applicants and their partners entirely separately.</p>
+<p>However, the Committee noted that a discrepancy could remain where the main applicant qualifies for settlement after three years while a dependant qualifies after five. For internationally mobile professionals with families, settlement arrangements remain an important consideration when deciding whether to relocate to the UK.</p>
+<h2><strong>What does this mean for prospective applicants?</strong></h2>
+<p>The MAC&rsquo;s recommendations are not yet changes to immigration law. The Government must decide whether to accept them and how any proposed reforms should be implemented. Nevertheless, the report provides a strong indication of the direction in which UK immigration policy may be moving.</p>
+<p>For entrepreneurs considering the Innovator Founder route, it is important to review business plans carefully and understand the potential implications of a longer settlement period and more demanding performance requirements. Indeed, those considering the Global Talent visa may find that the route continues to offer an attractive alternative to employer-sponsored immigration. However, proposed changes to settlement requirements could make it increasingly important to retain evidence of professional activity, earnings and continued engagement in the relevant field.</p>
+<p>Creative professionals should pay particular attention to the proposed income threshold. The MAC recognises that earnings in the creative industries can be irregular. However, applicants may need to demonstrate a stronger financial position when seeking settlement if the recommendations are adopted. Existing visa holders should also remember that recommendations do not automatically change the conditions of their current permission to stay.</p>
+<h2><strong>The wider implications for UK immigration policy</strong></h2>
+<p>The MAC review highlights the Government&rsquo;s continuing challenge in balancing immigration control with the need to attract international talent and entrepreneurial investment. Thus, the UK economy needs skilled professionals, innovative businesses and internationally recognised creative talent. However, the MAC&rsquo;s findings suggest that immigration routes must demonstrate measurable economic and professional value.</p>
+<p>For entrepreneurs, this could mean greater scrutiny of business performance. For highly talented professionals, the Global Talent route may remain an important pathway, although settlement could become more demanding. Our Government&rsquo;s response will therefore be pertinent to businesses, immigration professionals and prospective applicants worldwide.</p>
+<h2><strong>How Taylor Hampton Solicitors can help</strong></h2>
+<p>At Taylor Hampton Solicitors, our Immigration Team advises entrepreneurs, skilled professionals, internationally recognised individuals and businesses on UK immigration options.</p>
+<p>We assist with Global Talent visa applications, Innovator Founder applications, Skilled Worker visas and settlement matters. We also advise clients on changes to immigration policy and how proposed reforms could affect their longer-term plans. Perhaps you are considering establishing a business in the UK or applying under the Global Talent route and if so, obtaining advice at an early stage can help you identify the most appropriate immigration pathway.</p>
+<p>For advice on the latest Migration Advisory Committee recommendations and how they may affect your immigration plans, contact Leena Chouhan, Head of Immigration at Taylor Hampton Solicitors, by email at <a href="mailto:leena.chouhan@taylorhampton.co.uk">leena.chouhan@taylorhampton.co.uk</a> or by phone on +44 203 143 0322.</p>
+<p><em>Disclaimer: This article is provided for general information purposes only and does not constitute legal advice. Immigration rules, Home Office guidance and relevant procedures may change. The outcome of any application depends on its individual facts and the law applicable at the time. You should seek independent legal advice before making decisions about your immigration status.</em></p>`,
+  },
+    {
     id: 133,
     title: "Earned Settlement Reforms: Skilled Worker Justice Alliance Prepares for Potential Judicial Review",
     author: "Leena Chouhan",
