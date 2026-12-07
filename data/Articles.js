@@ -1,5 +1,63 @@
 export const ARTICLES = [
     {
+    id: 135,
+    title: "UK Net Migration Falls to Lowest Level Since 1997 as Asylum Claims Drop by 33%",
+    author: "Leena Chouhan",
+    date: "2026-12-01",
+    excerpt: "Leena Chouhan explains the latest UK immigration statistics, with net migration down to 77,000 and asylum claims down by a third. She also looks at what settlement changes could mean for skilled workers and employers.",
+    category: "Immigration",
+    slug: "uk-net-migration-falls-to-lowest-level-since-1997",
+    content: `
+      <p>This article by our Head of Immigration, Leena Chouhan, explains an important shift in the UK immigration data over the last ten years. The UK&rsquo;s latest immigration statistics reveal a significant shift in migration patterns. Net migration has fallen to its lowest level since 1997, while new Home Office figures show a 33% reduction in asylum claims. Work, study and family visa grants have also declined.</p>
+      <p>The figures, published by the Office for National Statistics (ONS) and the Home Office on 26 November 2026, provide an important insight into the changing UK immigration landscape. They also raise questions about the future of skilled migration, recruitment and the Government&rsquo;s proposed changes to settlement rules.</p>
+      <p>For employers, overseas professionals and individuals planning to relocate to the UK, these developments have important implications.</p>
+      <h2><strong>Net migration falls to 77,000</strong></h2>
+      <p>According to the latest provisional ONS estimates, net migration stood at 77,000 in the year ending June 2026. This represents a substantial fall from 204,000 in the previous 12-month period.</p>
+      <p>Excluding the exceptional circumstances of the Covid-19 pandemic, this is the lowest recorded estimate since 1997. In fact, the reduction reflects both fewer people arriving in the UK and relatively stable emigration figures. Moreover, long-term immigration fell by 17% to 738,000, compared with 893,000 in the year ending June 2025. Emigration remained broadly stable at 661,000, down slightly from 689,000.</p>
+      <p>The decline was largely driven by fewer arrivals from outside the EU.</p>
+      <p>Non-EU+ immigration fell from 671,000 to 550,000. This reduction was spread across work, study and asylum-related migration.</p>
+      <p>Of those arriving from outside the EU in the year ending June 2026:</p>
+      <ul><li>47% came for study-related reasons.</li><li>25% arrived for work.</li><li>13% came for asylum-related reasons.</li></ul>
+      <p>The figures also reveal different migration patterns between nationalities. Non-EU+ nationals continued to contribute to UK population growth, with net migration of +258,000. In contrast, net migration was negative for both EU+ nationals (-45,000) and British nationals (-137,000).</p>
+      <p>The ONS has stressed that these figures remain provisional. It has also highlighted additional uncertainty around estimates for British nationals following changes to its methodology.</p>
+      <h2><strong>The Home Office figures reveal a fall in work and study visas</strong></h2>
+      <p>The latest Home Office immigration statistics, covering the year ending September 2026, show further reductions across several visa categories.</p>
+      <p>A total of 230,000 work visas were granted, including dependants. This represents a 16% decrease on the previous year and is 63% below the peak recorded in the year ending December 2023. Additionally, sponsored study visas also declined by 23% to 336,000. Family visas fell by 17% to 56,000.</p>
+      <p>All in all, these figures reflect a tightening immigration environment and continuing changes to the UK&rsquo;s approach to overseas recruitment and migration.</p>
+      <p>So what about UK businesses? For UK businesses, particularly those operating in sectors that depend on international expertise, the changing position requires careful consideration. Employers need to understand the current sponsorship requirements and ensure that their recruitment strategies remain compliant with immigration rules.</p>
+      <h2><strong>Asylum claims fall by a third</strong></h2>
+      <p>The Home Office reports a 33% decrease in asylum claims in the year ending September 2026. This means that the number of people claiming asylum fell to approximately 74,000. Small boats remain a contentious issue and for those interested, apparently small boat arrivals also declined significantly. Around 27,000 people arrived by small boat during the same period, representing a 42% reduction compared with the previous year. The statistics also show a fall in the proportion of asylum applicants receiving protection at their initial decision.</p>
+      <p>Alongside this, the initial asylum grant rate dropped to 38%, compared with 45% in the previous year. This is the lowest level since 2018 and considerably below the peak of 77% recorded in the year ending September 2022. A total of 34,891 people received protection or other leave at initial decision, representing a 40% decrease. Meanwhile, 61,036 applications were refused.</p>
+      <p>Although the backlog of people awaiting an initial asylum decision has almost halved, the wider appeals backlog continues to grow. At the end of June 2026, the First-tier Tribunal&rsquo;s Immigration and Asylum Chamber had 90,341 outstanding cases. This compares with 6,319 cases in June 2022.</p>
+      <p>The figures therefore present a mixed picture. While the initial decision backlog has reduced, the growing appeals caseload continues to place considerable pressure on the immigration and asylum system.</p>
+      <h2><strong>Proposed settlement changes raise concerns for skilled workers</strong></h2>
+      <p>One of the most significant issues emerging from the latest statistics concerns the Government&rsquo;s proposed changes to settlement rules.</p>
+      <p>The Work Rights Centre (WoRC) has warned that tens of thousands of skilled migrant workers could face a 10-year qualifying period before securing permanent residence in the UK.</p>
+      <p>Its analysis identified potentially affected workers across several important occupations, including:</p>
+      <ul><li>5,996 researchers.</li><li>5,335 skilled construction workers.</li><li>9,446 skilled metal, electrical and electronic tradespeople.</li><li>2,348 workers in culture, media and sports occupations.</li><li>1,698 laboratory and engineering technicians.</li></ul>
+      <p>These figures relate to Certificates of Sponsorship issued between the first quarter of 2022 and the third quarter of 2026.</p>
+      <p>However, the actual number of affected workers could be considerably higher. The analysis does not include individuals who switched to Skilled Worker visas while already living in the UK.</p>
+      <p>WoRC has also raised concerns about the proposed higher salary threshold for the five-year settlement route.</p>
+      <p>Freedom of Information data obtained by the organisation showed that only 43% of Skilled Worker main applicants earned at least &pound;50,270 in 2023/24. A further 32% earned below this amount, while earnings could not be identified for the remaining 25%.</p>
+      <p>This raises important questions about whether many skilled professionals will be able to meet the proposed requirements.</p>
+      <p>For employers, the implications could be equally significant. Businesses may face difficulties retaining experienced overseas employees if workers are unable to meet the new settlement requirements or if sponsorship becomes financially unviable.</p>
+      <p>The Work Rights Centre has called on the Home Secretary to publish an economic impact assessment of the proposals.</p>
+      <h2><strong>What do the latest immigration figures mean for applicants and employers?</strong></h2>
+      <p>The latest statistics demonstrate that the UK immigration system is continuing to evolve.</p>
+      <p>Although net migration has fallen considerably, the demand for international skills and expertise remains important to the UK economy. However, tighter visa conditions and proposed changes to settlement could make long-term planning more difficult for both employers and overseas professionals.</p>
+      <p>For individuals already working in the UK, it is particularly important to understand how proposed settlement changes could affect their future eligibility for Indefinite Leave to Remain (ILR).</p>
+      <p>For those considering a move to the UK, choosing the correct immigration route and understanding the relevant salary, sponsorship and eligibility requirements are essential.</p>
+      <p>Employers should also review their sponsorship arrangements and consider the potential impact of changing immigration requirements on workforce planning and staff retention.</p>
+      <p>At Taylor Hampton Solicitors, we recognise that immigration decisions can have significant professional and personal consequences. Taking appropriate legal advice at an early stage can help applicants and businesses understand their options and plan with greater confidence.</p>
+      <h2><strong>How Taylor Hampton Solicitors can help</strong></h2>
+      <p>Taylor Hampton Solicitors advises individuals, families and businesses on UK immigration matters.</p>
+      <p>Our immigration team can provide guidance on Skilled Worker visas, Global Talent visas, family and partner applications, settlement and Indefinite Leave to Remain, as well as employer sponsorship and compliance.</p>
+      <p>If you are concerned about how the latest immigration developments or proposed settlement changes could affect you or your business, we recommend seeking advice on your individual circumstances.</p>
+      <p>Contact Leena Chouhan, Head of Immigration at Taylor Hampton Solicitors.<br />Email: <a href="mailto:leena.chouhan@taylorhampton.co.uk">leena.chouhan@taylorhampton.co.uk</a><br />Telephone: +44 203 143 0322</p>
+      <p><em><strong>Legal Disclaimer:</strong> This article provides general information about UK immigration developments as at 1 December 2026. It does not constitute legal advice and should not be relied upon as a substitute for advice on individual circumstances. Immigration rules and government policy are subject to change. Proposed changes should not be treated as implemented unless formally confirmed by the Government. Applicants and employers should seek professional legal advice before making immigration decisions.</em></p>
+    `,
+  },
+    {
     id: 134,
     title: "Migration Advisory Committee Update: The MAC Recommends Abolishing Innovator Founder Visa Over Poor Business Performance",
     author: "Leena Chouhan",
