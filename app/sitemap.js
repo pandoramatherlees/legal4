@@ -54,5 +54,6 @@ export default function sitemap() {
     { url: `${baseUrl}/news-articles/uk-earned-settlement-reforms-spark-backlash-migrant-refugee-organisations`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/earned-settlement-reforms-skilled-worker-justice-alliance-judicial-review`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/mac-recommends-abolishing-innovator-founder-visa-global-talent-review`, lastModified: new Date() },
+    { url: `${baseUrl}/news-articles/uk-net-migration-falls-to-lowest-level-since-1997`, lastModified: new Date() },
   ];
 }
