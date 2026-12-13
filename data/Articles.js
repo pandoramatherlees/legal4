@@ -1,5 +1,59 @@
 export const ARTICLES = [
     {
+    id: 136,
+    title: "Earned Settlement Reforms: What Do the Latest Changes Mean for Children, Young People and Migrant Families?",
+    author: "Leena Chouhan",
+    date: "2026-12-07",
+    excerpt: "Leena Chouhan examines the latest changes to the Earned Settlement reforms and what they mean for children, young adults and their families. She also looks at the questions the Home Affairs Committee wants answered.",
+    category: "Immigration",
+    slug: "earned-settlement-reforms-children-young-people-migrant-families",
+    content: `
+      <p>In this update, Leena examines the Government&rsquo;s proposed changes to the UK settlement system. For sure, the changes have been the subject of considerable debate, particularly for individuals and families who have spent years building their lives in the UK, often having the expectation that they will, in time, qualify for Indefinite Leave to Remain (ILR).</p>
+      <p>On 4 December 2026, the House of Commons Home Affairs Committee welcomed a number of changes made by the Government to its proposed Earned Settlement reforms. However, the Committee has also called for further clarification, particularly regarding the treatment of children and young people, vulnerable individuals and the timetable for implementation.</p>
+      <p>For many migrants, these developments are significant. Settlement is not simply an immigration milestone. Indeed, it stands for security and stability as well as a means to plan a future in the country that is home.</p>
+      <h2><strong>What is Earned Settlement?</strong></h2>
+      <p>The Government&rsquo;s Earned Settlement framework suggests significant changes to how migrants qualify for Indefinite Leave to Remain in the UK.</p>
+      <p>Under the framework published in November 2026, the standard qualifying period for settlement is expected to increase from five years to ten years. This is the time an individual must spend in the UK before qualifying and may then be adjusted according to factors such as these below:</p>
+      <ul><li>Character: Compliance with immigration and other legal requirements.</li><li>Contribution: An individual&rsquo;s sustained contribution to the UK.</li><li>Integration: Demonstrating meaningful integration into British society.</li><li>Residence: Recognised lawful and continuous residence in the UK.</li></ul>
+      <p>Immigration applicants should also satisfy mandatory requirements, including relevant suitability and character requirements, as well as demonstrating strong English language ability, passing the &lsquo;Life in the UK&rsquo; test and meeting the applicable financial and government debt requirements.</p>
+      <p>The Government has made some changes following its consultation and recommendations from parliamentary committees. However, important questions remain about how the framework will operate in practice.</p>
+      <h2><strong>What has changed for children and young people?</strong></h2>
+      <p>For youngsters, one of the most important worries has been the potential impact of the reforms on children who have grown up in the UK. This is because children and young people may have spent most, or even all, of their lives in this country without having any meaningful control over their immigration status. As such, their circumstances are often closely linked to those of their parents. Moreover, changes to settlement requirements can have significant consequences for their education, family life and long-term security at what might be a formative age.</p>
+      <p>The Government has now confirmed a number of important protections.</p>
+      <h3><strong>1. Young adults aged 18&ndash;24</strong></h3>
+      <p>It says that young adults who arrived in the UK as child dependants and retain their child-dependant status will be able to settle alongside their parents.</p>
+      <p>They must meet the relevant adult mandatory requirements, but will not be required to satisfy the individual income or earnings requirement. This is an important clarification for families whose children may reach adulthood before the family becomes eligible for settlement.</p>
+      <h3><strong>2. Children who have grown up in the UK</strong></h3>
+      <p>The Government has also confirmed that children who have spent seven years, or the majority of their lives, in the UK will continue to be able to use the existing private life settlement arrangements. Importantly, this is particularly relevant to children who have developed strong personal, educational and social connections in the UK and whose lives are firmly established here.</p>
+      <h3><strong>3. Children under 18</strong></h3>
+      <p>Children under 18 will continue to be able to settle alongside their parents, subject to the relevant requirements. As a result, this category will be exempt from certain adult requirements, including the income, government debt, English language and Life in the UK Test requirements. Nevertheless, suitability and criminality requirements will continue to apply.</p>
+      <p>These changes provide some reassurance for families. Nevertheless, the practical application of the rules, particularly where family circumstances are complicated or a young person is approaching the age of 25, will need careful consideration.</p>
+      <h2><strong>Why is the Home Affairs Committee still concerned?</strong></h2>
+      <p>Notwithstanding welcoming the Government&rsquo;s changes, the Home Affairs Committee has made clear that further work is needed.</p>
+      <p>In its correspondence dated 4 December 2026, the Committee raised concerns about the risk of children and young people falling through gaps in the immigration system. There is particular concern that young people may not fully understand their immigration status or the steps they need to take to maintain their lawful residence and eventual eligibility for settlement.</p>
+      <p>The Committee has therefore requested further information from the Government on how children and young people will be treated under the new framework and what safeguards will be introduced to ensure they are not unfairly disadvantaged. Indeed, the Committee remains worried about the treatment of vulnerable individuals, including victims of modern slavery and domestic abuse who may have been coerced into offending.</p>
+      <p>These are important issues. Immigration decisions must take account of individual circumstances, particularly where vulnerability, coercion or a person&rsquo;s age may have affected their ability to comply with requirements.</p>
+      <h2><strong>When will the new settlement rules come into force?</strong></h2>
+      <p>Another major concern is the lack of certainty surrounding implementation.</p>
+      <p>The Government suggests that the reforms will be introduced in phases, with the first changes to the Immigration Rules being laid in December 2026 and taking effect in January 2027. Further changes are expected during 2027 and 2028. However, the precise timetable for individual elements of the reforms remains unclear.</p>
+      <p>The Home Affairs Committee has requested further information about when the Government intends to introduce the different requirements, including changes to qualifying periods and the arrangements for calculating settlement eligibility. Applicants should note that for migrants who are approaching the end of their current qualifying period, this uncertainty is particularly important.</p>
+      <p>It is worth remembering that individuals who become eligible for ILR under the existing Immigration Rules may still be able to apply under those rules before the relevant changes take effect. The timing of an application can therefore be extremely important. Anyone approaching settlement eligibility should seek advice on their particular circumstances rather than assume that the current requirements will remain unchanged.</p>
+      <h2><strong>What should migrants and their families do now?</strong></h2>
+      <p>The proposed reforms demonstrate how important it is to understand your current immigration position and plan ahead.</p>
+      <p>At Taylor Hampton Solicitors we would encourage individuals and families to:</p>
+      <ul><li>Review their current visa conditions and settlement qualifying period.</li><li>Check when they are expected to become eligible for ILR under the existing rules.</li><li>Ensure that their immigration permission remains valid and that any extension applications are made on time.</li><li>Keep records of lawful residence, employment, income and other relevant evidence.</li><li>Consider how changes may affect children who are approaching adulthood or whose immigration status is dependent on a parent.</li><li>Obtain specialist legal advice before making decisions about an application or changing immigration route. Legal advice and support during these critical times can mean the difference between obtaining a visa and being declined.</li></ul>
+      <p>In particular, families should not assume that a child&rsquo;s immigration position will automatically be protected simply because their parents qualify for settlement. Every case needs to be considered individually, taking account of the applicable Immigration Rules, transitional arrangements and the family&rsquo;s circumstances.</p>
+      <h2><strong>The importance of getting the right advice</strong></h2>
+      <p>The Government&rsquo;s revised approach provides some welcome clarification, particularly for children and young adults who have grown up in the UK. However, the continued uncertainty around implementation and the treatment of vulnerable groups demonstrates that significant questions remain. For many families, the consequences of getting an immigration application wrong can be profound. A missed deadline, an incorrect assumption about eligibility or a failure to understand the transitional provisions could affect a person&rsquo;s ability to secure permanent residence.</p>
+      <p>At Taylor Hampton Solicitors, we understand that immigration matters are about more than paperwork. They concern families, livelihoods, long-term security and the ability to build a future in the UK.</p>
+      <p>As the Earned Settlement framework develops, obtaining accurate and up-to-date legal advice will be increasingly important.</p>
+      <h2><strong>Need advice about your immigration status or settlement application?</strong></h2>
+      <p>If you are currently living in the UK, approaching eligibility for Indefinite Leave to Remain, or concerned about how the proposed Earned Settlement reforms may affect you or your family, Taylor Hampton Solicitors can help.</p>
+      <p>Contact Taylor Hampton Solicitors on +44 203 143 0322 to arrange a consultation with our immigration team and discuss your circumstances and the options available to you. Leena Chouhan can be reached on <a href="mailto:leena.chouhan@taylorhampton.co.uk">leena.chouhan@taylorhampton.co.uk</a> and her profile can be viewed on this website.</p>
+      <p><em><strong>Disclaimer:</strong> This article is provided for general information and educational purposes only and does not constitute legal advice. UK immigration law and the Immigration Rules are subject to change. The application of the Earned Settlement reforms, including transitional arrangements, will depend on the final Immigration Rules and relevant Home Office guidance. Individual circumstances differ, and readers should obtain independent legal advice before making any immigration application or decision.</em></p>
+    `,
+  },
+    {
     id: 135,
     title: "UK Net Migration Falls to Lowest Level Since 1997 as Asylum Claims Drop by 33%",
     author: "Leena Chouhan",
