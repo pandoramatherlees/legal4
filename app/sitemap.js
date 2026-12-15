@@ -56,5 +56,6 @@ export default function sitemap() {
     { url: `${baseUrl}/news-articles/mac-recommends-abolishing-innovator-founder-visa-global-talent-review`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/uk-net-migration-falls-to-lowest-level-since-1997`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/earned-settlement-reforms-children-young-people-migrant-families`, lastModified: new Date() },
+    { url: `${baseUrl}/news-articles/uk-immigration-rules-2027-skilled-worker-settlement-ten-years`, lastModified: new Date() },
   ];
 }
