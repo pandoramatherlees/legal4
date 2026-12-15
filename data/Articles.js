@@ -1,5 +1,71 @@
 export const ARTICLES = [
     {
+    id: 137,
+    title: "UK Immigration Rules 2027: Skilled Worker Settlement Period is doubling from Five to Ten Years Under New Earned Settlement Reforms",
+    author: "Leena Chouhan",
+    date: "2026-12-15",
+    excerpt: "Leena Chouhan explains the December 2026 Statement of Changes, which doubles the standard Skilled Worker settlement period to ten years from 27 January 2027. She sets out who keeps the five-year route and what to do now.",
+    category: "Immigration",
+    slug: "uk-immigration-rules-2027-skilled-worker-settlement-ten-years",
+    content: `
+      <h2><strong>Introduction</strong></h2>
+      <p>In this article by Leena Chouhan of Taylor Hampton Solicitors we examine important reforms planned for next year.</p>
+      <p>The UK Government announces significant changes to the Immigration Rules, marking the beginning of a major overhaul of the settlement system for migrant workers.</p>
+      <p>Under the first phase of the Government&rsquo;s new Earned Settlement model, the standard qualifying period for Skilled Workers seeking Indefinite Leave to Remain (ILR) will increase from five years to ten years. Importantly, these changes are published through the Statement of Changes to the Immigration Rules issued on 10 December 2026 and are scheduled to take effect on 27 January 2027.</p>
+      <p>For thousands of individuals currently working in the UK on Skilled Worker visas, these reforms could have significant implications for their long-term immigration plans, family circumstances and future eligibility for permanent residence.</p>
+      <p>However, applicants, please be aware, not everyone will be affected in the same way. Certain workers can keep their access to a five-year settlement route, subject to meeting specific conditions and transitional provisions.</p>
+      <p>At Taylor Hampton, we understand how important certainty and careful planning are for individuals and families building their futures in the UK. Understanding these changes now is essential.</p>
+      <h2><strong>What Is the New UK Earned Settlement Model?</strong></h2>
+      <p>The Government&rsquo;s Earned Settlement model represents a significant change in the way migrants qualify for permanent residence in the UK.</p>
+      <p>Previously, many Skilled Worker visa holders could apply for Indefinite Leave to Remain after completing five years of continuous qualifying residence, provided they met the relevant immigration, employment, salary and other requisites. Now, however, under the new arrangements, the standard qualifying period will increase to ten years.</p>
+      <p>Indeed, the Government describes the new approach as one in which an applicant earns settlement through an individual&rsquo;s contribution, integration and compliance with the UK&rsquo;s immigration system.</p>
+      <p>The reforms are being introduced in phases, with the Skilled Worker settlement changes forming the first stage.</p>
+      <h2><strong>Will Skilled Workers Now Have to Wait Ten Years for ILR?</strong></h2>
+      <p>Not necessarily.</p>
+      <p>Although the standard qualifying period is increasing from five to ten years, certain categories of Skilled Workers will continue to have access to a five-year settlement pathway.</p>
+      <p>The main exceptions include:</p>
+      <h3><strong>1. Skilled Workers Earning at Least &pound;50,271</strong></h3>
+      <p>Skilled Workers whose salary is at least &pound;50,271, paid by their licensed sponsor, may retain the opportunity to qualify for settlement after five years. Applicants must still satisfy the other applicable requirements of the Skilled Worker route. Meeting the salary threshold alone does not automatically guarantee eligibility for ILR.</p>
+      <h3><strong>2. Certain Public Service Workers</strong></h3>
+      <p>Specified public service workers employed in relevant occupations at Regulated Qualifications Framework (RQF) Level 6 or above will also retain access to the five-year settlement pathway. This is an important distinction for eligible professionals working in qualifying public service roles.</p>
+      <h3><strong>3. Transitional Protection for Certain Existing Workers</strong></h3>
+      <p>The Government has also introduced transitional arrangements designed to protect certain workers who entered or switched into the Skilled Worker route before the publication of the Immigration White Paper in May 2025.</p>
+      <p>These arrangements cover specified care workers and certain health and education public service workers employed in occupations below RQF Level 6. Those who meet the relevant conditions may retain access to the five-year settlement pathway. For care workers relying on these transitional provisions, there is an additional earnings requirement. They must demonstrate earnings of at least &pound;25,000 from their licensed sponsor during the preceding 12 months.</p>
+      <p>Certain periods of maternity, paternity, adoption and sick leave can be taken into account when assessing this requirement. So it&rsquo;s particularly important for affected workers to establish whether they fall within the protected categories before making assumptions about their settlement eligibility.</p>
+      <h2><strong>Important: The Five-Year Settlement Route Will Be Subject to Time Limits</strong></h2>
+      <p>One particularly important feature of the new arrangements is that the five-year pathway based on the &pound;50,271 salary threshold or the transitional provisions will generally be available on a one-off basis. This means that applicants will generally be expected to apply for settlement within 28 days of completing their five-year qualifying period.</p>
+      <p>Nevertheless, transitional protections will apply to certain individuals who, when the new rules take effect, already hold immigration permission extending beyond the end of their five-year qualifying period or have already completed that period.</p>
+      <p>If you are a Skilled Worker Visa holder it makes it particularly important to review your immigration history, current visa expiry date and anticipated ILR eligibility date. It is best to take the advice of an expert. To note: Waiting too long to understand the applicable provisions could create unnecessary complications.</p>
+      <h2><strong>When Do the New Skilled Worker Settlement Rules Take Effect?</strong></h2>
+      <p>The key implementation date is 27 January 2027. However, the wider Statement of Changes introduces several other immigration amendments with different commencement dates.</p>
+      <p>The main dates to be aware of are:</p>
+      <ul><li>10 December 2026: The Government published the new Statement of Changes. The suspension of the grant of visit visas to Eritrean nationals took effect at 3pm on this date.</li><li>1 January 2027: Changes to the Immigration Salary List and the introduction of the revised Temporary Shortage List take effect.</li><li>27 January 2027: The first phase of the Earned Settlement reforms, including the increase in the standard Skilled Worker settlement qualifying period, takes effect.</li></ul>
+      <p>Anyone affected by these changes should consider the relevant commencement date for their particular immigration route.</p>
+      <h2><strong>What Is Happening to the Immigration Salary List?</strong></h2>
+      <p>The Statement of Changes also confirms the closure of the Immigration Salary List (ISL).</p>
+      <p>It is being replaced by a new Temporary Shortage List (TSL), following the completion of the Migration Advisory Committee&rsquo;s review.</p>
+      <p>The revised list significantly reduces the number of occupations eligible for overseas recruitment, with 28 occupations remaining.</p>
+      <p>The new arrangements are intended to restrict access to overseas recruitment for certain medium-skilled occupations, while retaining provision for roles considered important to the UK&rsquo;s industrial strategy and critical infrastructure.</p>
+      <p>Some existing Skilled Worker visa holders may benefit from transitional arrangements when applying for extensions or changes of employment. However, these protections will depend on the occupation concerned and whether it remains eligible under the relevant rules. Employers and sponsored workers should therefore carefully review the changes before making recruitment or employment decisions.</p>
+      <h2><strong>Other Important Changes to the UK Immigration Rules</strong></h2>
+      <p>The December 2026 Statement of Changes also introduces several additional amendments.</p>
+      <p>These include:</p>
+      <ul><li>Suspension of the grant of UK visit visas to Eritrean nationals.</li><li>Introduction of a mandatory online form for certain failed asylum seekers wishing to make further submissions.</li><li>Amendments to the family visa financial requirements, allowing decision-makers to consider all relevant evidence when assessing whether income is genuine and has not been artificially inflated.</li><li>Reinstatement of the Transit Without Visa Scheme in the Immigration Rules.</li><li>Changes relating to the Ukraine Permission Extension Scheme.</li><li>Amendments to student financial sponsorship requirements.</li><li>Changes to provisions relating to victims of domestic abuse.</li></ul>
+      <p>Such developments demonstrate that the latest reforms extend well beyond Skilled Worker settlement and may affect individuals across several immigration categories.</p>
+      <h2><strong>What Should Skilled Worker Visa Holders Do Now?</strong></h2>
+      <p>The introduction of the Earned Settlement model makes forward planning more important than ever.</p>
+      <p>If you currently hold a Skilled Worker visa, or are considering applying for one, you should not assume that the previous five-year settlement arrangements will automatically apply to you.</p>
+      <p>Consider the following steps:</p>
+      <ol><li><strong>1. Check your immigration history.</strong> Establish when you entered or switched into the Skilled Worker route and whether the transitional arrangements may apply.</li><li><strong>2. Review your salary and occupation.</strong> Determine whether your salary meets the relevant &pound;50,271 threshold or whether your occupation falls within one of the specified protected categories.</li><li><strong>3. Establish your potential ILR eligibility date.</strong> Calculate your qualifying residence period and consider the effect of the new commencement and transitional provisions.</li><li><strong>4. Review your sponsor and employment arrangements.</strong> Changes to salary, occupation, sponsorship and employment can affect your immigration position.</li><li><strong>5. Obtain advice before making important immigration decisions.</strong> The interaction between the existing Immigration Rules, the new settlement framework and transitional arrangements can be complex. Individual circumstances matter.</li></ol>
+      <h2><strong>How Taylor Hampton Can Help</strong></h2>
+      <p>As a result of these announcements, the changes to the UK Immigration Rules may have far-reaching consequences for Skilled Workers, employers and families planning their future in the UK. Thus, understanding whether you are protected by transitional arrangements, qualify for the five-year pathway or may now be subject to the ten-year settlement period is essential.</p>
+      <p>At Taylor Hampton, we can assist with understanding the implications of immigration rule changes and assessing the relevant requirements in light of your individual circumstances. If you are concerned about how the new Earned Settlement reforms could affect your route to Indefinite Leave to Remain, seeking advice sooner rather than later may help you make informed decisions.</p>
+      <p>Contact Taylor Hampton today on +44 203 143 0322 to discuss your UK immigration circumstances and find out how we may be able to assist. Alternatively you can email Leena on <a href="mailto:leena.chouhan@taylorhampton.co.uk">leena.chouhan@taylorhampton.co.uk</a></p>
+      <p>You can also contact our team through the Taylor Hampton website to arrange an initial discussion.</p>
+      <p><em><strong>Disclaimer:</strong> This article is provided for general information and educational purposes only. It reflects the announced Immigration Rules changes as at 15 December 2026 and is not intended to constitute legal advice or a substitute for advice on individual circumstances. Immigration Rules, guidance and transitional arrangements are subject to change. Eligibility for settlement depends on the specific requirements applicable to each applicant, including their immigration history and personal circumstances. Readers should obtain appropriate legal advice before making decisions or submitting an immigration application.</em></p>
+    `,
+  },
+    {
     id: 136,
     title: "Earned Settlement Reforms: What Do the Latest Changes Mean for Children, Young People and Migrant Families?",
     author: "Leena Chouhan",
