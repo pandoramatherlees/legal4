@@ -57,5 +57,6 @@ export default function sitemap() {
     { url: `${baseUrl}/news-articles/uk-net-migration-falls-to-lowest-level-since-1997`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/earned-settlement-reforms-children-young-people-migrant-families`, lastModified: new Date() },
     { url: `${baseUrl}/news-articles/uk-immigration-rules-2027-skilled-worker-settlement-ten-years`, lastModified: new Date() },
+    { url: `${baseUrl}/news-articles/uk-immigration-rules-nhs-doctor-unable-to-reunite-with-wife-trapped-in-gaza`, lastModified: new Date() },
   ];
 }
